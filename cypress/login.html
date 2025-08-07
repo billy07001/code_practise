@@ -1,0 +1,29 @@
+<!-- login.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+</head>
+<body>
+  <h1>Login</h1>
+  <form id="login-form">
+    <input type="text" id="username" placeholder="Username" /><br />
+    <input type="password" id="password" placeholder="Password" /><br />
+    <button type="submit">Login</button>
+  </form>
+  <div id="message"></div>
+
+  <script>
+    document.getElementById('login-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+      if (user === 'admin' && pass === '1234') {
+        document.getElementById('message').innerText = 'Login success';
+      } else {
+        document.getElementById('message').innerText = 'Login failed';
+      }
+    });
+  </script>
+</body>
+</html>
